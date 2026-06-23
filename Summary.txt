@@ -1,0 +1,13 @@
+Programming Summary
+
+## Approach
+
+The assignment specifies that all vertical lines are continuous from the top half of the image to the bottom half. Based on this requirement, the application scans only the middle row of the image and counts transitions from white pixels to black pixels. Each transition represents the start of a new vertical line.
+
+## Unexpected Considerations
+
+Since the images are stored in JPG format, exact pixel values may be slightly altered due to compression. To account for this, the application classifies pixels as black using a darkness threshold rather than requiring an exact RGB value of (0,0,0).
+
+## Complexity
+
+The solution runs in O(width) time because only a single row of pixels is scanned. This is more efficient than scanning every pixel in the image, which would require O(width × height) time.
